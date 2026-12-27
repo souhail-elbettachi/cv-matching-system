@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CV Matcher</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>CV Matcher</h1>
+        <form id="uploadForm" enctype="multipart/form-data">
+            <div class="section">
+                <label for="cv">1. Ton CV (PDF, 5 Mo maximum)</label>
+                <input id="cv" type="file" name="cv_file" accept=".pdf" required>
+            </div>
+            
+            <div class="section">
+                <label for="offre">2. L'offre d'emploi</label>
+                <textarea id="offre" name="job_description" placeholder="Colle l'annonce ici..." required></textarea>
+            </div>
+            
+            <button type="submit" id="btnSubmit">Analyser le Match</button>
+        </form>
+
+        <p id="error" class="error hidden" role="alert"></p>
+        <div id="result" class="hidden" aria-live="polite">
+            <div class="score-circle">
+                <span id="scoreValue">0</span>%
+            </div>
+            <p id="scoreMessage"></p>
+            <p><strong>Présents dans le CV :</strong> <span id="commonTerms"></span></p>
+            <p><strong>À vérifier, absents du CV :</strong> <span id="missingTerms"></span></p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
