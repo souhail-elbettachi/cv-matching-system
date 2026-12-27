@@ -30,6 +30,7 @@ def envoyer(app, contenu, offre="Python Flask Docker", nom="cv.pdf"):
 
 def test_nettoyage_garde_les_noms_techniques():
     assert clean_text("Développeur C++, C# et Node.js.") == "developpeur c++ c# node.js"
+    assert clean_text("API d'analyse avec scikit-learn, langage C") == "api analyse scikit-learn langage c"
 
 
 def test_score_identique_et_sans_rapport():

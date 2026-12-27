@@ -1,7 +1,11 @@
 # CV Matching System
 
+[![tests](https://github.com/souhail-elbettachi/cv-matching-system/actions/workflows/tests.yml/badge.svg)](https://github.com/souhail-elbettachi/cv-matching-system/actions/workflows/tests.yml)
+
 Application web qui compare un CV (PDF) à une offre d'emploi. Elle donne un score de
 similarité et liste les termes de l'offre présents ou absents du CV.
+
+![Analyse d'un CV fictif](docs/images/analyse.png)
 
 ## Fonctionnement
 
